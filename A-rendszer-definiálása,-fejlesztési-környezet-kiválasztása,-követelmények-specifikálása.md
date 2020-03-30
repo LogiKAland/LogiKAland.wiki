@@ -11,3 +11,10 @@ Ha a kódtörő játékos nem találja ki a feladott kombinációt 10 tippeléss
 A számítógép összesíti a játékos által az összes játék folyamán elért pontokat.
 
 A számjegyes, képes változatokra is a fent leírt szabály érvényes, csak ezekben az esetekben nem színeket, hanem számokat, illetve képet kell kitalálni.
+Elvárások a megvalósítással kapcsolatban
+A játékot Android Stúdió 3.5 segítségével valósítjuk meg. Mobiltelefonon, tableten is futtatható legyen.  
+A játéknak az előző pontban leírt játékmenet alapján kell lezajlania. 
+A megvalósítás egyéb részletei nem szabályozottak, tetszőleges komponensek alkalmazhatóak, színek helyett lehetnek számok, képek is. 
+Bármely megvalósítás esetén a felhasználó felület egyértelmű, áttekinthető legyen.
+A tippek kiértékelése fontos, így lehetőség szerint minden szituációra teszteljük.
+ Az adatbevitel ellenőrzött, biztonságos legyen.
