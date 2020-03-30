@@ -1,4 +1,4 @@
-A rendszer definiálása
+### A rendszer definiálása
 A LogiKAland játék, a hagyományos MasterMind játék egy változata.
 A játék célja, az egyik játékos által elrejtett szín,- szám,- képkombinációt a másik játékosnak ki kell találnia, minél kevesebb lépésből.
 Az elsőként említett játékos a kódrejtő, a másik játékos a kódtörő. A LogiKAland játék esetében, a kódrejtő a számítógép (tablet, okostelefon stb.), az élő játékos a kódtörő. 
