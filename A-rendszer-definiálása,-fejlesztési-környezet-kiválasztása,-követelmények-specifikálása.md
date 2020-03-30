@@ -18,3 +18,14 @@ A megvalósítás egyéb részletei nem szabályozottak, tetszőleges komponense
 Bármely megvalósítás esetén a felhasználó felület egyértelmű, áttekinthető legyen.
 A tippek kiértékelése fontos, így lehetőség szerint minden szituációra teszteljük.
  Az adatbevitel ellenőrzött, biztonságos legyen.
+A felhasználókban új igény merül fel [user would like to have a new feature]. -szerintem kész
+A rendszer indoklása: A program fejlesztésére a Projekt Labor keretében kerül sor.-szerintem kész
+Az igények, követelmények elemzése, meghatározása (követelményspecifikáció) [Requirement Analysis]. 
+Rendszerjavaslat kidolgozása (funkcionális specifikáció, ütemterv, szerződéskötés) [Functional Analysis]. 
+Rendszerspecifikáció (megvalósíthatósági tanulmány, nagyvonalú rendszerterv) [Analysis & Design]. 
+Logikai és fizikai tervezés (logikai- és fizikai rendszerterv) [Analysis & Design]. 
+Implementáció (szoftver)[Implementation]. 
+Tesztelés (tesztterv, tesztesetek, teszt napló, validált szoftver) [Testing & Validation]. 
+Rendszerátadás és bevezetés (felhasználói dokumentáció) [Delivery & Deployment]. 
+Üzemeletetés és karbantartás (rendszeres mentés) [Operating & Maintenance]. 
+
