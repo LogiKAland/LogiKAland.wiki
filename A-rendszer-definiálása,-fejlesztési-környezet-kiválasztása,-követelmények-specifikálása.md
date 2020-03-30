@@ -1,11 +1,15 @@
-### A rendszer definiálása
+### ### A rendszer definiálása
+
 A LogiKAland játék, a hagyományos MasterMind játék egy változata.
 A játék célja, az egyik játékos által elrejtett szín,- szám,- képkombinációt a másik játékosnak ki kell találnia, minél kevesebb lépésből.
+
 Az elsőként említett játékos a kódrejtő, a másik játékos a kódtörő. A LogiKAland játék esetében, a kódrejtő a számítógép (tablet, okostelefon stb.), az élő játékos a kódtörő. 
 Színek: piros, kék, piros, sárga ????
+
 A kitalálandó színkombináció 3? színből áll, amelyet a ……..? alapszín közül lehet kiválasztani. A sorrend is számít. Az ismétlődés megengedett, tehát 2, 3, vagy akár 4 helyen is szerepelhet az elrejtett színkombinációban.
 Miután a kódrejtő elrejtette a kitalálandó kombinációt, a kódtörő tippelhet. A kódtörő játékos legfeljebb 10-szer tippelhet. Ha a kódtörő játékos nem találja ki a feladott kombinációt 10 tippeléssel, lehetősége van új játékot kérni, illetve a játékot feladni. 
 Pontozás meg kell beszélni!!!
+
 Minden tipp után egy pont jár a kódrejtő játékosnak.
 Ha a kódtörő játékos nem találja ki a feladott kombinációt 10 tippeléssel sem, akkor plusz egy pont jár a kódrejtő játékosnak. 
 A számítógép összesíti a játékos által az összes játék folyamán elért pontokat.
