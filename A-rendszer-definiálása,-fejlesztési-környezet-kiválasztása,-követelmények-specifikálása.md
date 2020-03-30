@@ -1,4 +1,4 @@
-A rendszer definiálása ŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰŰ
+A rendszer definiálása
 A LogiKAland játék, a hagyományos MasterMind játék egy változata.
 A játék célja, az egyik játékos által elrejtett szín,- szám,- képkombinációt a másik játékosnak ki kell találnia, minél kevesebb lépésből.
 Az elsőként említett játékos a kódrejtő, a másik játékos a kódtörő. A LogiKAland játék esetében, a kódrejtő a számítógép (tablet, okostelefon stb.), az élő játékos a kódtörő. 
@@ -19,13 +19,13 @@ Bármely megvalósítás esetén a felhasználó felület egyértelmű, áttekin
 A tippek kiértékelése fontos, így lehetőség szerint minden szituációra teszteljük.
  Az adatbevitel ellenőrzött, biztonságos legyen.
 A felhasználókban új igény merül fel [user would like to have a new feature]. -szerintem kész
-A rendszer indoklása: A program fejlesztésére a Projekt Labor keretében kerül sor.-szerintem kész
-Az igények, követelmények elemzése, meghatározása (követelményspecifikáció) [Requirement Analysis]. 
-Rendszerjavaslat kidolgozása (funkcionális specifikáció, ütemterv, szerződéskötés) [Functional Analysis]. 
-Rendszerspecifikáció (megvalósíthatósági tanulmány, nagyvonalú rendszerterv) [Analysis & Design]. 
-Logikai és fizikai tervezés (logikai- és fizikai rendszerterv) [Analysis & Design]. 
-Implementáció (szoftver)[Implementation]. 
-Tesztelés (tesztterv, tesztesetek, teszt napló, validált szoftver) [Testing & Validation]. 
-Rendszerátadás és bevezetés (felhasználói dokumentáció) [Delivery & Deployment]. 
-Üzemeletetés és karbantartás (rendszeres mentés) [Operating & Maintenance]. 
+1.A rendszer indoklása: A program fejlesztésére a Projekt Labor keretében kerül sor.-szerintem kész
+2.Az igények, követelmények elemzése, meghatározása (követelményspecifikáció) [Requirement Analysis]. 
+3.Rendszerjavaslat kidolgozása (funkcionális specifikáció, ütemterv, szerződéskötés) [Functional Analysis]. 
+4.Rendszerspecifikáció (megvalósíthatósági tanulmány, nagyvonalú rendszerterv) [Analysis & Design]. 
+5.Logikai és fizikai tervezés (logikai- és fizikai rendszerterv) [Analysis & Design]. 
+6.Implementáció (szoftver)[Implementation]. 
+7.Tesztelés (tesztterv, tesztesetek, teszt napló, validált szoftver) [Testing & Validation]. 
+8.Rendszerátadás és bevezetés (felhasználói dokumentáció) [Delivery & Deployment]. 
+9.Üzemeletetés és karbantartás (rendszeres mentés) [Operating & Maintenance]. 
 
