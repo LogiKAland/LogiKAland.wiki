@@ -1,4 +1,4 @@
-### ### A rendszer definiálása
+A rendszer definiálása
 
 A LogiKAland játék, a hagyományos MasterMind játék egy változata.
 A játék célja, az egyik játékos által elrejtett szín,- szám,- képkombinációt a másik játékosnak ki kell találnia, minél kevesebb lépésből.
