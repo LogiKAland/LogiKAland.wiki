@@ -44,23 +44,23 @@ K03:felhasználóbarát - a program felülete és kezelhetősége legyen a felha
   Fejlesztés a Projektlabor módszertana szerint történik
 Működő játék elkészítése
 Grafikus felhasználói felület készítése
- miért (rendszer célja), A projekt célja az objektum-orientált fejlesztési módszertan bemutatása, csoportmunka gyakorlása, és egy működő játékprogram és a dokumentációk elkészítése.
-A rendszer célja, hogy a gyerekek játékosan tanuljanak. Ismerjék a játék helyes használatát, a játék előnyét. Figyelembe kell venni azt is, hogy ezen programok különböző eszközökön
-zökkenőmentesen kell működniük. Fontos szempont az is, hogy ezen programok széleskörűen elérhetőeknek kell lenniük és ingyenesnek. Mindenki számára legyen egyértelmű a kezelőfelület.
+*  miért (rendszer célja), A projekt célja az objektum-orientált fejlesztési módszertan bemutatása, csoportmunka gyakorlása, és egy működő játékprogram és a dokumentációk elkészítése.
+* A rendszer célja, hogy a gyerekek játékosan tanuljanak. Ismerjék a játék helyes használatát, a játék előnyét. Figyelembe kell venni azt is, hogy ezen programok különböző eszközökön
+* zökkenőmentesen kell működniük. Fontos szempont az is, hogy ezen programok széleskörűen elérhetőeknek kell lenniük és ingyenesnek. Mindenki számára legyen egyértelmű a kezelőfelület.
 
 
- hogyan (terv),hardveres, szoftveres  kezelői funkciók:
-A rendszer hardver igényei: mobiltelefon, tablet, számítógép
-A rendszer szoftveres igényei: futtatni tudja az Androidos rendszert.
-Fejlesztési, működési és karbantartási környezet
-A fejlesztés és karbantartás az Android Stúdió 3.5 segítségével. 
- mikor (időpont), Legkésőbb az utolsó órán (2020. május 15.) véglegesíteni kell a rendszert.
+*  hogyan (terv),hardveres, szoftveres  kezelői funkciók:
+* A rendszer hardver igényei: mobiltelefon, tablet, számítógép
+* A rendszer szoftveres igényei: futtatni tudja az Androidos rendszert.
+* Fejlesztési, működési és karbantartási környezet
+* A fejlesztés és karbantartás az Android Stúdió 3.5 segítségével. 
+*  mikor (időpont), Legkésőbb az utolsó órán (2020. május 15.) véglegesíteni kell a rendszert.
 
- és miből (erőforrások)
- Személyi és erőforrás követelmény
-A fejlesztés saját számítógépen történik. Szükséges a Android operációs rendszer fejlesztői környezet.
-A fejlesztők feladatai:
-Vörösné Székely Henriett: a projekt vezetője, dokumentáció, rendszer tervezés,programozás
-Kleszóné Kántor Tímea: dokumentáció,objektumok tervezése, grafikai programozás
-Dr.Walter-Szűcs Judit:dokumentáció,objektumok tervezése, grafikai programozás
-Szrenkáné Lukács Kinga:dokumentáció,objektumok tervezése, grafikai programozás
+*  és miből (erőforrások)
+*  Személyi és erőforrás követelmény
+* A fejlesztés saját számítógépen történik. Szükséges a Android operációs rendszer fejlesztői környezet.
+* A fejlesztők feladatai:
+* Vörösné Székely Henriett: a projekt vezetője, dokumentáció, rendszer tervezés,programozás
+* Kleszóné Kántor Tímea: dokumentáció,objektumok tervezése, grafikai programozás
+* Dr.Walter-Szűcs Judit:dokumentáció,objektumok tervezése, grafikai programozás
+* Szrenkáné Lukács Kinga:dokumentáció,objektumok tervezése, grafikai programozás
