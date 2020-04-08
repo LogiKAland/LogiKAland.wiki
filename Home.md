@@ -1,6 +1,6 @@
 
- Projekt labor - Informatika 4. félév
- A projekt name: LogiKAland , avagy Próbáld ki magad, pörgesd az agyad!
+ #  Projekt labor - Informatika 4. félév
+##  A projekt name: LogiKAland , avagy Próbáld ki magad, pörgesd az agyad!
 
  * A projektben részt vesznek:
 
