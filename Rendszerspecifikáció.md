@@ -17,6 +17,7 @@ Részletes rendszerterv
 Fontos, hogy reális legyen, azaz megvalósítható lépéseket írjon elő. 
 A rendszerterv hasonló szerepet játszik a szoftverfejlesztésben, mint a tervrajz az építkezéseken, 
 tehát elég részletesnek kell lennie, hogy ebből a programozók képesek legyenek megvalósítani a szoftvert.)
+
 1.mit (rendszer):a felhasználó szemszögéből határozzuk meg az elkészítendő funkciókat a funkcionális specifikáció alapján.
 
 *  K01: Rendszer használati esetek és lefutásai meghatározzák az oktató oldal funkcióinak meg valósulását pl: bejelentkezés, menü használat, alkalmazási elemek elérése, kijelentkezés.
