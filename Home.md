@@ -1,4 +1,4 @@
-Welcome to the LogiKAland wiki!
+
  Projekt labor - Informatika 4. félév
  A projekt name: LogiKAland , avagy Próbáld ki magad, pörgesd az agyad!
 
