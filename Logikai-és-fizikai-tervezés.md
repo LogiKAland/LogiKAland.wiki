@@ -2,8 +2,8 @@ A logikai és fizikai rendszertervek nagyvonalú vagy részletes rendszertervek,
 A fizikai rendszerterv a logikai rendszerterv finomítása. A finomítás során figyelembe vesszük a fizikai megszorításokat. Gyakran úgy tűnik, hogy a logikai és a fizikai modell nagyon távol áll egymástól, mert ha a logikai modellben vázolt megoldás például túl lassú lenne, akkor a fizikaiban egy teljesen másik megoldást kell leírni. Nekünk nem fog a fizikai rendszerterv eltérni, ennek reményét fejezzük ki!!!!
 A rendszerterv alapja a funkcionális specifikáció. Míg a funkcionális specifikáció a felhasználó szemszögéből írja le a rendszert, addig a rendszerterv a programozók, illetve üzemeltetők szemszögéből.
 Egy rendszerterv általában az alábbi fejezetekből és alfejezetekből áll: Itt a dokumentáció feltevésének beosztása, a program feltevésének beosztása, mintha külön-külön írtuk volna. Az ütemterv a beosztás.A rendszer célja, projekt terv, szerepkörök felülről másolhatók.
-* >  A rendszer célja
-*  Projekt terv
+# *  A rendszer célja
+# *  Projekt terv
 * o Projektszerepkörök, felelősségek-az erőforrásoknál írtam ilyet, és Heni kivételével mindenkinek egyforma. Másolható ide. 
 * Szotverfejlesztő  felelős a projekt elkészültéért, közös megvalósításáért.
 * o Projektmunkások és felelősségeik 
