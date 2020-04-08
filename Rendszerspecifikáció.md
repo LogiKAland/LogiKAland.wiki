@@ -5,10 +5,12 @@ akarunk a jövőben létrehozni. Fontos, hogy reális legyen, azaz megvalósíth
 Háromfajta rendszertervet különböztetünk meg:
 
 ∙ konceptuális (mit, miért), 
+
  nagyvonalú (mit, miért, hogyan, miből), 
  részletes (mit, miért, hogyan, miből, mikor). 
 
- mit (rendszer),// -
+ mit (rendszer)
+
 Részletes rendszerterv 
 
 (A rendszerterv egy írásban rögzített specifikáció, amely leírja hogy mit akarunk a jövőben létrehozni. 
@@ -17,13 +19,13 @@ A rendszerterv hasonló szerepet játszik a szoftverfejlesztésben, mint a tervr
 tehát elég részletesnek kell lennie, hogy ebből a programozók képesek legyenek megvalósítani a szoftvert.)
 1.mit (rendszer):a felhasználó szemszögéből határozzuk meg az elkészítendő funkciókat a funkcionális specifikáció alapján.
 
-K01: Rendszer használati esetek és lefutásai meghatározzák az oktató oldal funkcióinak meg valósulását pl: bejelentkezés, menü használat, alkalmazási elemek elérése, kijelentkezés.
-K02: Határ osztályok legfontosabb elem mi látszódik  képernyön
-K03: Menü hierarchiák: milyen funkció honnan érhető  el, hányszintes.
-K04: Képernyő tervek: egyedi jól megkülönböztethető megjelenési stílus,egyszerű áttekinthető elemek: háttér, keret, fejléc-lábléc tartalma, navigáció aktuális szint jelzése 
-K05: Fizikai követelmények: Fizikai környezet: milyen platformon (Java, .NET, Android Stúdió…)  milyen operációs rendszerre és hardverre,  hálózat felépítése, ingyenes software komponensek
-fejlesztő eszközök, keretrendszer.
-K07 Platformfüggetlen keretrendszer
+*  K01: Rendszer használati esetek és lefutásai meghatározzák az oktató oldal funkcióinak meg valósulását pl: bejelentkezés, menü használat, alkalmazási elemek elérése, kijelentkezés.
+*  K02: Határ osztályok legfontosabb elem mi látszódik  képernyön
+*  K03: Menü hierarchiák: milyen funkció honnan érhető  el, hányszintes.
+*  K04: Képernyő tervek: egyedi jól megkülönböztethető megjelenési stílus,egyszerű áttekinthető elemek: háttér, keret, fejléc-lábléc tartalma, navigáció aktuális szint jelzése 
+*  K05: Fizikai követelmények: Fizikai környezet: milyen platformon (Java, .NET, Android Stúdió…)  milyen operációs rendszerre és hardverre,  hálózat felépítése, ingyenes software komponensek
+* fejlesztő eszközök, keretrendszer.
+*  K07 Platformfüggetlen keretrendszer
 
 2.miért (rendszer célja): Az, hogy a gyerekek játékosan tanuljanak..Ismerjék meg ezen programok előnyét, hogyan lehet játszva tanulni. Maga a programnak különbséget kell tennie a különböző felhasználók között
 és más-más lehetőségeket kell kínálnia, mivel más-más okokból fogják a programokat használni. Lehetőséget kell biztosítani, hogy a játékok valamilyen szinten
@@ -44,22 +46,23 @@ K03:felhasználóbarát - a program felülete és kezelhetősége legyen a felha
   Fejlesztés a Projektlabor módszertana szerint történik
 Működő játék elkészítése
 Grafikus felhasználói felület készítése
-*  miért (rendszer célja), A projekt célja az objektum-orientált fejlesztési módszertan bemutatása, csoportmunka gyakorlása, és egy működő játékprogram és a dokumentációk elkészítése.
+  miért (rendszer célja), A projekt célja az objektum-orientált fejlesztési módszertan bemutatása, csoportmunka gyakorlása, és egy működő játékprogram és a dokumentációk elkészítése.
 * A rendszer célja, hogy a gyerekek játékosan tanuljanak. Ismerjék a játék helyes használatát, a játék előnyét. Figyelembe kell venni azt is, hogy ezen programok különböző eszközökön
 * zökkenőmentesen kell működniük. Fontos szempont az is, hogy ezen programok széleskörűen elérhetőeknek kell lenniük és ingyenesnek. Mindenki számára legyen egyértelmű a kezelőfelület.
 
 
-*  hogyan (terv),hardveres, szoftveres  kezelői funkciók:
+   hogyan (terv),hardveres, szoftveres  kezelői funkciók:
 * A rendszer hardver igényei: mobiltelefon, tablet, számítógép
 * A rendszer szoftveres igényei: futtatni tudja az Androidos rendszert.
 * Fejlesztési, működési és karbantartási környezet
 * A fejlesztés és karbantartás az Android Stúdió 3.5 segítségével. 
-*  mikor (időpont), Legkésőbb az utolsó órán (2020. május 15.) véglegesíteni kell a rendszert.
+  mikor (időpont), Legkésőbb az utolsó órán (2020. május 15.) véglegesíteni kell a rendszert.
 
-*  és miből (erőforrások)
+  és miből (erőforrások)
 *  Személyi és erőforrás követelmény
 * A fejlesztés saját számítógépen történik. Szükséges a Android operációs rendszer fejlesztői környezet.
-* A fejlesztők feladatai:
+
+  A fejlesztők feladatai:
 * Vörösné Székely Henriett: a projekt vezetője, dokumentáció, rendszer tervezés,programozás
 * Kleszóné Kántor Tímea: dokumentáció,objektumok tervezése, grafikai programozás
 * Dr.Walter-Szűcs Judit:dokumentáció,objektumok tervezése, grafikai programozás
