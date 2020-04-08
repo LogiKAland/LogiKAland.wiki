@@ -37,24 +37,24 @@ A játékosság mindenek előtt. Ez azt jelenti, hogy úgy tanuljanak, hogy azt 
 
 
 ### Követelménylista
-K01:Stabil működés minden esetben
-K02:Egyszerű használhatóság
-K03:Ingergazdag
-K07:Felhasználóbarát
-K08:Keresőoptimalizált
-K09:Mobilbarát
-K10:Reflexív
-K11:Interaktív
-K12:Motiváló
-K13:Használatra ösztönző
-K14:Szakszerű
+* K01:Stabil működés minden esetben
+* K02:Egyszerű használhatóság
+* K03:Ingergazdag
+* K07:Felhasználóbarát
+* K08:Keresőoptimalizált
+* K09:Mobilbarát
+* K10:Reflexív
+* K11:Interaktív
+* K12:Motiváló
+* K13:Használatra ösztönző
+* K14:Szakszerű
 
-K16:Egyértelmű
-K17:Optimalizálás
-K18:Átlátható felépítés
+* K16:Egyértelmű
+* K17:Optimalizálás
+* K18:Átlátható felépítés
 
-K20:Egyszerűség
-K21:Különböző tartalom felhasználócsoportonként.
+* K20:Egyszerűség
+* K21:Különböző tartalom felhasználócsoportonként.
 
 
 
