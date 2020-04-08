@@ -2,8 +2,8 @@ A logikai és fizikai rendszertervek nagyvonalú vagy részletes rendszertervek,
 A fizikai rendszerterv a logikai rendszerterv finomítása. A finomítás során figyelembe vesszük a fizikai megszorításokat. Gyakran úgy tűnik, hogy a logikai és a fizikai modell nagyon távol áll egymástól, mert ha a logikai modellben vázolt megoldás például túl lassú lenne, akkor a fizikaiban egy teljesen másik megoldást kell leírni. Nekünk nem fog a fizikai rendszerterv eltérni, ennek reményét fejezzük ki!!!!
 A rendszerterv alapja a funkcionális specifikáció. Míg a funkcionális specifikáció a felhasználó szemszögéből írja le a rendszert, addig a rendszerterv a programozók, illetve üzemeltetők szemszögéből.
 Egy rendszerterv általában az alábbi fejezetekből és alfejezetekből áll: Itt a dokumentáció feltevésének beosztása, a program feltevésének beosztása, mintha külön-külön írtuk volna. Az ütemterv a beosztás.A rendszer célja, projekt terv, szerepkörök felülről másolhatók.
-***  A rendszer célja**
-***  Projekt terv**
+_* A rendszer célja_
+_* Projekt terv_
 * o Projektszerepkörök, felelősségek-az erőforrásoknál írtam ilyet, és Heni kivételével mindenkinek egyforma. Másolható ide. 
 * Szotverfejlesztő  felelős a projekt elkészültéért, közös megvalósításáért.
 * o Projektmunkások és felelősségeik 
@@ -15,11 +15,11 @@ A projektben résztvevő csoporttársak, akik együttesen felelnek a szoftver el
 1. program pályákkal bővítése, az alap programot kibővíti 3 pályával, activityvel_
 1. tesztelés, elsőként a fejlesztői csapat alfa, béta és felhasználó szintű tesztelés végez _
 1. projekt befejezése (teszt eredmények összegzése) a tesztelés után felmerült pozitív és negatív észrevételek kezelése, a LogiKAland játék fejlesztésének lezárása_
-*  Üzleti folyamatok modellje esetünkben nem relaváns
+_*  Üzleti folyamatok modellje esetünkben nem relaváns_
 * o Üzleti szereplők 
 * o Üzleti folyamatok 
 * o Üzleti entitások 
-*  Követelmények 
+_*  Követelmények _
 * o Funkcionális követelmények 
 * o Nemfunkcionális követelmények 
 * o Törvényi előírások, szabványok 
@@ -30,31 +30,31 @@ A projektben résztvevő csoporttársak, akik együttesen felelnek a szoftver el
 * o Határosztályok 
 * o Menü-hierarchiák 
 * o Képernyőtervek 
-*  Fizikai környezet 
+_*  Fizikai környezet _
 * o Vásárolt softwarekomponensek és külső rendszerek 
 * o Hardver és hálózati topológia 
 * o Fizikai alrendszerek 
 * o Fejlesztő eszközök 
 * o Keretrendszer (pl. Spring) 
-*  Absztrakt domain modell 
+_*  Absztrakt domain modell _
 * o Domain specifikáció, fogalmak 
 * o Absztrakt komponensek, ezek kapcsolatai 
-*  Architekturális terv 
+_*  Architekturális terv _
 * o Egy architekturális tervezési minta (pl. MVC, 3-rétegű alkalmazás, …) 
 * o Az alkalmazás rétegei, fő komponensei, ezek kapcsolatai 
 * o Változások kezelése 
 * o Rendszer bővíthetősége 
 * o Biztonsági funkciók 
-*  Adatbázis terv 
+_*  Adatbázis terv _
 * o Logikai adatmodell 
 * o Tárolt eljárások 
 * o Fizikai adatmodellt legeneráló SQL szkript 
-*  Implementációs terv 
+_*  Implementációs terv_ 
 * o Perzisztencia-osztályok 
 * o Üzleti logika osztályai 
 * o Kliensoldal osztályai 
-*  Tesztterv 
+_*  Tesztterv _
 Alfa, béta és felhasználó átvételi teszt valósul meg a fejlesztés során. Mindhárom teszt során a kész szoftver teljes körűen kerül tesztelesre csak más más felhasználó körben, amennyiben szükséges a visszajelzések, értékelések után egy egy tesztszint befejezését követően módosulhat a szoftver. HA GONDOLJUK AZ ÖSSZES FUNKCIÓT, GOMBOT LEHET/KELL RÉSZLETEZNI, CSAK ANNYIRA NEM ISMEREM
-*  Telepítési terv 
-* Esetünkben nem releváns, online fut a szoftver és nem kell külön a felhasználóknak telepíteni. 
-*  Karbantartási terv 
+_*  Telepítési terv _
+Esetünkben nem releváns, online fut a szoftver és nem kell külön a felhasználóknak telepíteni. ???????
+_*  Karbantartási terv _
