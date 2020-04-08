@@ -10,11 +10,11 @@ Egy rendszerterv általában az alábbi fejezetekből és alfejezetekből áll: 
 A projektben résztvevő csoporttársak, akik együttesen felelnek a szoftver elkészültéért. 
 * o Ütemterv 
 * o Mérföldkövek 
-1. 1.dokumentáció elkészítése, a projekt csapat elkészíti a LogiKAland című játék teljes Életút dokumentációját, kidolgozza a fejlesztés menetét, ütemét, részletesen meghatározzak a projekt kivitelezését.
-1. 2.alap program elkészítése, a fejlesztői csapat a dokumentáció alapján elkészíti a projektben szereplő LogiKAland játék alapprogramját
-1. 3.program pályákkal bővítése, az alap programot kibővíti 3 pályával, activityvel
-1. 4.tesztelés, elsőként a fejlesztői csapat alfa, béta és felhasználó szintű tesztelés végez 
-1. 5.projekt befejezése (teszt eredmények összegzése) a tesztelés után felmerült pozitív és negatív észrevételek kezelése, a LogiKAland játék fejlesztésének lezárása
+1. dokumentáció elkészítése, a projekt csapat elkészíti a LogiKAland című játék teljes Életút dokumentációját, kidolgozza a fejlesztés menetét, ütemét, részletesen meghatározzak a projekt kivitelezését.
+1. alap program elkészítése, a fejlesztői csapat a dokumentáció alapján elkészíti a projektben szereplő LogiKAland játék alapprogramját
+1. program pályákkal bővítése, az alap programot kibővíti 3 pályával, activityvel
+1. tesztelés, elsőként a fejlesztői csapat alfa, béta és felhasználó szintű tesztelés végez 
+1. projekt befejezése (teszt eredmények összegzése) a tesztelés után felmerült pozitív és negatív észrevételek kezelése, a LogiKAland játék fejlesztésének lezárása
 *  Üzleti folyamatok modellje esetünkben nem relaváns
 * o Üzleti szereplők 
 * o Üzleti folyamatok 
