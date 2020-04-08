@@ -3,14 +3,14 @@ A fizikai rendszerterv a logikai rendszerterv finomítása. A finomítás során
 A rendszerterv alapja a funkcionális specifikáció. Míg a funkcionális specifikáció a felhasználó szemszögéből írja le a rendszert, addig a rendszerterv a programozók, illetve üzemeltetők szemszögéből.
 Egy rendszerterv általában az alábbi fejezetekből és alfejezetekből áll: Itt a dokumentáció feltevésének beosztása, a program feltevésének beosztása, mintha külön-külön írtuk volna. Az ütemterv a beosztás.A rendszer célja, projekt terv, szerepkörök felülről másolhatók.
  A rendszer célja
- Projekt terv 
+ **Projekt terv **
 o Projektszerepkörök, felelősségek-az erőforrásoknál írtam ilyet, és Heni kivételével mindenkinek egyforma. Másolható ide. 
 Szotverfejlesztő  felelős a projekt elkészültéért, közös megvalósításáért.
 o Projektmunkások és felelősségeik 
 A projektben résztvevő csoporttársak, akik együttesen felelnek a szoftver elkészültéért. 
 o Ütemterv 
 o Mérföldkövek 
-1. dokumentáció elkészítése, a projekt csapat elkészíti a LogiKAland című játék teljes Életút dokumentációját, kidolgozza a fejlesztés menetét, ütemét, részletesen meghatározzak a projekt kivitelezését.
+1.dokumentáció elkészítése, a projekt csapat elkészíti a LogiKAland című játék teljes Életút dokumentációját, kidolgozza a fejlesztés menetét, ütemét, részletesen meghatározzak a projekt kivitelezését.
 2.alap program elkészítése, a fejlesztői csapat a dokumentáció alapján elkészíti a projektben szereplő LogiKAland játék alapprogramját
 3.program pályákkal bővítése, az alap programot kibővíti 3 pályával, activityvel
 4.tesztelés, elsőként a fejlesztői csapat alfa, béta és felhasználó szintű tesztelés végez 
