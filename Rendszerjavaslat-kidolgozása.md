@@ -99,13 +99,13 @@ Megfeleltetés: A program adottságai előreláthatólag alkalmasak lesznek az �
 ## Ütemterv
 A projekt készítői vállalják, hogy a május elejéig a programot a Projeklabor keretei között megvalósítják.
 A hetente elvégzendő feladatok a következők:
-● A team összeállasa, a feladat megbeszélése
-● A rendszer definiálása, feljesztési környezet kiválasztása, követelmények specifikálása.
-● Funkcionális modell.
-● Prototípus kiválasztása, tervezes.
-● Prototípus implementálása.
-● Prototípus demonstráció, kiértékelés,
-● Bemutatás, kiértékelés, összefoglalás.EZEKET AZ ELŐZŐBŐL ÁTVETTEM!!!
+* ● A team összeállasa, a feladat megbeszélése
+* ● A rendszer definiálása, feljesztési környezet kiválasztása, követelmények specifikálása.
+* ● Funkcionális modell.
+* ● Prototípus kiválasztása, tervezes.
+* ● Prototípus implementálása.
+* ● Prototípus demonstráció, kiértékelés,
+* ● Bemutatás, kiértékelés, összefoglalás.EZEKET AZ ELŐZŐBŐL ÁTVETTEM!!!
 
 Az ütemterv határozza meg, hogy mely funkciók kerülnek be a rendszer következő verziójába??? és melyek maradnak ki.
 
