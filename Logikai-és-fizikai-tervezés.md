@@ -3,6 +3,8 @@ A fizikai rendszerterv a logikai rendszerterv finomítása. A finomítás során
 A rendszerterv alapja a funkcionális specifikáció. Míg a funkcionális specifikáció a felhasználó szemszögéből írja le a rendszert, addig a rendszerterv a programozók, illetve üzemeltetők szemszögéből.
 Egy rendszerterv általában az alábbi fejezetekből és alfejezetekből áll: Itt a dokumentáció feltevésének beosztása, a program feltevésének beosztása, mintha külön-külön írtuk volna. Az ütemterv a beosztás.A rendszer célja, projekt terv, szerepkörök felülről másolhatók.
 *  A rendszer célja
+***
+
 *  Projekt terv
 * o Projektszerepkörök, felelősségek-az erőforrásoknál írtam ilyet, és Heni kivételével mindenkinek egyforma. Másolható ide. 
 * Szotverfejlesztő  felelős a projekt elkészültéért, közös megvalósításáért.
