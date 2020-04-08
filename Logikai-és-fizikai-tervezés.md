@@ -11,7 +11,6 @@ A projektben résztvevő csoporttársak, akik együttesen felelnek a szoftver el
 o Ütemterv 
 o Mérföldkövek 
 1. dokumentáció elkészítése, a projekt csapat elkészíti a LogiKAland című játék teljes Életút dokumentációját, kidolgozza a fejlesztés menetét, ütemét, részletesen meghatározzak a projekt kivitelezését.
-
 2.alap program elkészítése, a fejlesztői csapat a dokumentáció alapján elkészíti a projektben szereplő LogiKAland játék alapprogramját
 3.program pályákkal bővítése, az alap programot kibővíti 3 pályával, activityvel
 4.tesztelés, elsőként a fejlesztői csapat alfa, béta és felhasználó szintű tesztelés végez 
