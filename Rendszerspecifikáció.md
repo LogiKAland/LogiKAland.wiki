@@ -18,7 +18,7 @@ Fontos, hogy reális legyen, azaz megvalósítható lépéseket írjon elő.
 A rendszerterv hasonló szerepet játszik a szoftverfejlesztésben, mint a tervrajz az építkezéseken, 
 tehát elég részletesnek kell lennie, hogy ebből a programozók képesek legyenek megvalósítani a szoftvert.)
 
-1.mit (rendszer):a felhasználó szemszögéből határozzuk meg az elkészítendő funkciókat a funkcionális specifikáció alapján.
+**1.mit **(rendszer):a felhasználó szemszögéből határozzuk meg az elkészítendő funkciókat a funkcionális specifikáció alapján.
 
 *  K01: Rendszer használati esetek és lefutásai meghatározzák az oktató oldal funkcióinak meg valósulását pl: bejelentkezés, menü használat, alkalmazási elemek elérése, kijelentkezés.
 *  K02: Határ osztályok legfontosabb elem mi látszódik  képernyön
@@ -28,14 +28,14 @@ tehát elég részletesnek kell lennie, hogy ebből a programozók képesek legy
 * fejlesztő eszközök, keretrendszer.
 *  K07 Platformfüggetlen keretrendszer
 
-2.miért (rendszer célja): Az, hogy a gyerekek játékosan tanuljanak..Ismerjék meg ezen programok előnyét, hogyan lehet játszva tanulni. Maga a programnak különbséget kell tennie a különböző felhasználók között
+**2.miért **(rendszer célja): Az, hogy a gyerekek játékosan tanuljanak..Ismerjék meg ezen programok előnyét, hogyan lehet játszva tanulni. Maga a programnak különbséget kell tennie a különböző felhasználók között
 és más-más lehetőségeket kell kínálnia, mivel más-más okokból fogják a programokat használni. Lehetőséget kell biztosítani, hogy a játékok valamilyen szinten
 offline formában is működjenek, mert az iskolákban nem biztos, hogy minden teremben van net.
 Figyelembe kell venni azt is, hogy ezen programok különböző eszközökön zökkenőmentesen kell működniük. Fontos szempont az is, hogy ezen programok széleskörűen elérhetőeknek kell lenniük és ingyenesnek.Fontos, hogy a grafikus megjelenés korszerű legyen, lekösse a diák figyelmét, ne érezze azt, ez egy iskolai, kötelező projekt. 
 A feladatokban is igyekezzünk korszerű példákat felhozni, újdonságokat tartalmazzanak, szórakoztató jellegű is legyen, hogy könnyebben tudjanak azonosulni vele a diákok.
 Mindenki számára legyen egyértelmű a kezelőfelület, mindenki ki tudjon igazodni a programon, ne nagyon legyenek olyan pontjai, amik félreérthetőek, bonyodalmakat okozhat.
 
-3.hogyan (terv):
+**3.hogyan **(terv):
 Követelmények: letölthetőek és internet hozzáférés nélkül működjenek.
 Funkcionális követelmények: 
 * K01:átláthatóság - ennek  megfelelően, egy olyan program legyen, amely minden programozó számára átlátható kódolással legyen megírva. Fontos az, hogy a programozók mindig értsék a munkatársaik logikáját. A kód legyen könnyen olvasható, hogy bárki be tudjon csatlakozni a munkába, és tudja folytatni azt.
