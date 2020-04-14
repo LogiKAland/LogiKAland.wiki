@@ -1,0 +1,1 @@
+### [A játék tervezete - kattintható link](https://drive.google.com/open?id=123Rtdn2td0le-bzkobeoz-R7KH-p3LAJj2Gx690BszE)
