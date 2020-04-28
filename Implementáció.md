@@ -3,5 +3,6 @@ Szerencsés esetben rendelkezésükre áll egy részletes rendszerterv, ami met�
 Az implementáció során törekednünk kell arra, hogy könnyen újrafelhasználható és rugalmas kódot írjunk. Erről nagy részletességgel írunk a programozás technológia fejezetben. 
 
 Létrejövő termékek:
-                     forráskód, 
-                     programozói dokumentáció. 
+                    
+                      forráskód, 
+                      programozói dokumentáció. 
