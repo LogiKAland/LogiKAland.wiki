@@ -105,8 +105,7 @@ A hetente elvégzendő feladatok a következők:
 * Prototípus kiválasztása, tervezes.
 * Prototípus implementálása.
 * Prototípus demonstráció, kiértékelés,
-* Bemutatás, kiértékelés, összefoglalás.EZEKET AZ ELŐZŐBŐL ÁTVETTEM!!!
-
+* Bemutatás, kiértékelés, összefoglalás.
 Az ütemterv határozza meg, hogy mely funkciók kerülnek be a rendszer következő verziójába??? és melyek maradnak ki.
 
 
