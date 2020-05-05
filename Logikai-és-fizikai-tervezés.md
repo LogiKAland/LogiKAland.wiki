@@ -59,7 +59,7 @@ A projektben résztvevő csoporttársak, akik együttesen felelnek a szoftver el
 * o Üzleti logika osztályai 
 * o Kliensoldal osztályai 
 *  Tesztterv
-Alfa, béta és felhasználó átvételi teszt valósul meg a fejlesztés során. Mindhárom teszt során a kész szoftver teljes körűen kerül tesztelesre csak más más felhasználó körben, amennyiben szükséges a visszajelzések, értékelések után egy egy tesztszint befejezését követően módosulhat a szoftver. HA GONDOLJUK AZ ÖSSZES FUNKCIÓT, GOMBOT LEHET/KELL RÉSZLETEZNI, CSAK ANNYIRA NEM ISMEREM
+Alfa, béta és felhasználó átvételi teszt valósul meg a fejlesztés során. Mindhárom teszt során a kész szoftver teljes körűen kerül tesztelésre csak más más felhasználó körben, amennyiben szükséges a visszajelzések, értékelések után egy egy tesztszint befejezését követően módosulhat a szoftver. HA GONDOLJUK AZ ÖSSZES FUNKCIÓT, GOMBOT LEHET/KELL RÉSZLETEZNI, CSAK ANNYIRA NEM ISMEREM
 *  Telepítési terv
 Esetünkben nem releváns, online fut a szoftver és nem kell külön a felhasználóknak telepíteni. 
 *  Karbantartási terv
