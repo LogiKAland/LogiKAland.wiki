@@ -8,11 +8,11 @@ A dokumentáció elsődleges célja segítségnyújtás a program leendő felhas
 ###     a dokumentáció legyen olvasható: a túlságos (és kizárólagos) formalizálás az érthetőség rovására megy;
 ###     a dokumentáció legyen pontos: az olvasója minden kérdésére tartalmazza a választ.
 
-### 2. Lehetséges elemei:	- a futási környezet leírása: számítógép, operációs rendszer, memóriaméret, perifériaigény, grafikus kártya;
-			### - a használat leírása – hogyan kell a programot betölteni/elindítani, milyen kérdéseket tesz fel, mik a lehetséges válaszok, mik a program egyes lépései, lehetőségei;
-### 			- bemenő adatok, eredmények, szolgáltatások részletes leírása: mit, mikor, milyen sorrendben kell megadni (részletes funkcionális leírás);
-### 			- mintaalkalmazás – példafutás;
-### 			- hibaüzenetek és a hibák lehetséges okai – mi a teendő valamely hibaüzenet láttán.
+### ### 2. Lehetséges elemei:	- a futási környezet leírása: számítógép, operációs rendszer, memóriaméret, perifériaigény, grafikus kártya;
+### - a használat leírása – hogyan kell a programot betölteni/elindítani, milyen kérdéseket tesz fel, mik a lehetséges válaszok, mik a program egyes lépései, lehetőségei;
+### ### - bemenő adatok, eredmények, szolgáltatások részletes leírása: mit, mikor, milyen sorrendben kell megadni (részletes funkcionális leírás);
+### ### - mintaalkalmazás – példafutás;
+### ### - hibaüzenetek és a hibák lehetséges okai – mi a teendő valamely hibaüzenet láttán.
 
 ### 3. Formai követelmények
 A dokumentáció használatát néhány formai jellemző nagyban megkönnyítheti. Ezek egyike a tartalomjegyzék. Másik, dokumentációkban ennél ritkábban használt, de néha kifejezetten nagy segítséget nyújtó eszköz az index.
