@@ -1,0 +1,2 @@
+# Üzemeletetés és karbantartás
+### A tanítási környezetben használt szoftver nem igényel különösebb karbantartást. A felhasználás során felmerülő esetleges hibák, igények, lehetőségek közvetlenül a fejlesztő tanárhoz jutnak el, aki egyedül, vagy csapattársaival együtt igyekszik orvosolni azokat.
