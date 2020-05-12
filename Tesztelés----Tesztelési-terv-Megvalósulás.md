@@ -39,8 +39,6 @@ Az átvételi teszt hasonlóan a rendszerteszthez az egész rendszert teszteli, 
 * felhasználói teszt-május vége
 Utóbbi két tesztelési forma a körülmények miatt elmaradt!
 A tesztelés megvalósulását külön táblázat tartalmazza!
- 
 
- 
 
 
