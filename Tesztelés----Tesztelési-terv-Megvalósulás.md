@@ -37,7 +37,7 @@ Az átvételi teszt hasonlóan a rendszerteszthez az egész rendszert teszteli, 
 * alfa teszt-május eleje
 * béta teszt- május közepe
 * felhasználói teszt-május vége
-Utóbbi két tesztelési forma a körülmények miatt elmaradt!
+Utóbbi tesztelési forma a körülmények miatt elmaradt!
 A tesztelés megvalósulását külön táblázat tartalmazza!
 
 
